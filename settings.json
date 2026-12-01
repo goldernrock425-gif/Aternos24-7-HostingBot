@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "noob",
     "password": "",
-    "type": "offline"
+    "type": "offine"
   },
   "server": {
     "ip": "Diwakar2806.aternos.me",
-    "port": 29946,
-    "version": "",
+    "port": 59359,
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
